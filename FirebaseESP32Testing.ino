@@ -12,13 +12,13 @@
 #include <FirebaseClient.h>
 
 // --- ganti sesuai jaringan & project ---
-#define WIFI_SSID "Hotspot"
-#define WIFI_PASSWORD "1234567890x"
+#define WIFI_SSID "Your Wifi SSID"
+#define WIFI_PASSWORD "Your Wifi Password"
 
-#define Web_API_KEY "AIzaSyDGjBdm5emTTt3oWXALi1jSf_OtQAc5jAo"
-#define DATABASE_URL "https://esp-project-cb07a-default-rtdb.asia-southeast1.firebasedatabase.app/"
-#define USER_EMAIL "faiz.akbar.abdullah@gmail.com"
-#define USER_PASS "1234567890y"
+#define Web_API_KEY "Firebase API Key"
+#define DATABASE_URL "Database URL"
+#define USER_EMAIL "Firebase Email Authentication"
+#define USER_PASS "Firebase Email Password"
 // --------------------------------------
 
 // Prototipe
